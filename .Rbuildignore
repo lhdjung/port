@@ -18,3 +18,5 @@
 ^app$
 ^special-scripts$
 ^CITATION\.cff$
+^man/figures/logo\.R$
+^man/figures/logo-large\.png$
